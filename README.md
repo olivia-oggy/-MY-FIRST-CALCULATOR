@@ -25,13 +25,13 @@ This calculator performs basic mathematical operations. It was created as part o
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/python-basic-calculator.git
+git clone https://github.com/YOUR-USERNAME/python-basic-calculator.git](https://github.com/olivia-oggy/-MY-FIRST-CALCULATOR.git
 ```
 
 2. Open the project folder:
 
 ```bash
-cd python-basic-calculator
+cd first.py
 ```
 
 3. Run the calculator:
